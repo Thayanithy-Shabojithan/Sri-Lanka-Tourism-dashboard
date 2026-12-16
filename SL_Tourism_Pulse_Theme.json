@@ -1,0 +1,79 @@
+{
+  "name": "SL Tourism Pulse",
+  "dataColors": [
+    "#F2B33D",
+    "#2EC4B6",
+    "#E76F51",
+    "#8AB6F9",
+    "#C77DFF",
+    "#90BE6D",
+    "#F4A3B4",
+    "#5DADE2",
+    "#FFD166",
+    "#06D6A0"
+  ],
+  "background": "#10273D",
+  "foreground": "#EAF2F8",
+  "tableAccent": "#F2B33D",
+  "good": "#2EC4B6",
+  "bad": "#E76F51",
+  "neutral": "#9FB3C8",
+  "minimum": "#13324F",
+  "center": "#1F7A8C",
+  "maximum": "#2EC4B6",
+  "textClasses": {
+    "callout": { "fontSize": 26, "fontFace": "Segoe UI Semibold", "color": "#FFFFFF" },
+    "title": { "fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#EAF2F8" },
+    "header": { "fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#EAF2F8" },
+    "label": { "fontSize": 10, "fontFace": "Segoe UI", "color": "#9FB3C8" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": false }],
+        "border": [{ "show": false }],
+        "dropShadow": [{ "show": false }],
+        "visualHeader": [{ "background": { "solid": { "color": "#10273D" } }, "foreground": { "solid": { "color": "#9FB3C8" } } }],
+        "title": [{ "fontColor": { "solid": { "color": "#EAF2F8" } }, "fontSize": 12, "fontFamily": "Segoe UI Semibold" }],
+        "categoryAxis": [{ "labelColor": { "solid": { "color": "#9FB3C8" } }, "showAxisTitle": false, "gridlineShow": false }],
+        "valueAxis": [{ "labelColor": { "solid": { "color": "#9FB3C8" } }, "showAxisTitle": false, "gridlineColor": { "solid": { "color": "#1E3A57" } } }],
+        "legend": [{ "labelColor": { "solid": { "color": "#C9D6E3" } } }],
+        "labels": [{ "color": { "solid": { "color": "#EAF2F8" } } }]
+      }
+    },
+    "page": {
+      "*": {
+        "outspace": [{ "color": { "solid": { "color": "#06131F" } } }]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "columnHeaders": [{ "fontColor": { "solid": { "color": "#F2B33D" } }, "backColor": { "solid": { "color": "#10273D" } } }],
+        "values": [{
+          "fontColorPrimary": { "solid": { "color": "#EAF2F8" } },
+          "backColorPrimary": { "solid": { "color": "#10273D" } },
+          "fontColorSecondary": { "solid": { "color": "#EAF2F8" } },
+          "backColorSecondary": { "solid": { "color": "#13304A" } }
+        }],
+        "grid": [{ "gridHorizontalColor": { "solid": { "color": "#1E3A57" } }, "outlineColor": { "solid": { "color": "#1E3A57" } } }]
+      }
+    },
+    "pivotTable": {
+      "*": {
+        "columnHeaders": [{ "fontColor": { "solid": { "color": "#F2B33D" } }, "backColor": { "solid": { "color": "#10273D" } } }],
+        "rowHeaders": [{ "fontColor": { "solid": { "color": "#EAF2F8" } }, "backColor": { "solid": { "color": "#10273D" } } }],
+        "values": [{
+          "fontColorPrimary": { "solid": { "color": "#FFFFFF" } },
+          "backColorPrimary": { "solid": { "color": "#10273D" } }
+        }],
+        "grid": [{ "gridHorizontalColor": { "solid": { "color": "#10273D" } }, "gridVerticalColor": { "solid": { "color": "#10273D" } } }]
+      }
+    },
+    "slicer": {
+      "*": {
+        "header": [{ "fontColor": { "solid": { "color": "#9FB3C8" } } }],
+        "items": [{ "fontColor": { "solid": { "color": "#EAF2F8" } }, "background": { "solid": { "color": "#10273D" } } }]
+      }
+    }
+  }
+}
